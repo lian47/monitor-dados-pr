@@ -49,7 +49,7 @@ def resumo_por_cidade():
 @app.route("/api/atualizar", methods=["POST"])
 def rodar_etl():
     executar_etl()
-    return jsonify({"mensagem: " : "ETL executado e dados atualizados com sucesso!"})
+    return jsonify({"mensagem:" : "ETL executado e dados atualizados com sucesso!"})
 
 if __name__ == "__main__":
     app.run(debug=True, port=5000)

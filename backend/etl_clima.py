@@ -45,7 +45,7 @@ def criar_banco():
     conexao.close()
 
 def executar_etl():
-    print("Iniciando rotina de ATL...")
+    print("Iniciando rotina de ETL...")
     criar_banco()
     agora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
