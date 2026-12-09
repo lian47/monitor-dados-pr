@@ -52,4 +52,4 @@ def rodar_etl():
     return jsonify({"mensagem:" : "ETL executado e dados atualizados com sucesso!"})
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    app.run(debug=False, port=5000)

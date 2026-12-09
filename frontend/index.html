@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monitor Regional Paraná - Dashboard de Dados</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1>Monitor Regional Paraná</h1>
+          <p class="subtitle">
+            Pipeline ETL (Python) + SQLite + API REST + Dashboard Web
+          </p>
+        </div>
+        <button id="btnAtualizar">Atualizar Dados (Rodar ETL)</button>
+      </header>
+
+      <!-- Cards de Resumo (Query GROUP BY) -->
+      <section class="cards-grid" id="cardsResumo"></section>
+      <!-- Gráfico -->
+      <section class="box">
+        <h2>Temperatura Média por Praça (°C)</h2>
+        <canvas id="graficoTemperatura" height="90"></canvas>
+      </section>
+
+      <!-- Tabela de Histórico -->
+      <section class="box">
+        <h2>Histórico de Coletas (Últimos 15 registros)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Cidade</th>
+              <th>Temperatura</th>
+              <th>Vento</th>
+              <th>Condição</th>
+              <th>Data/Hora Coleta</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaHistorico"></tbody>
+        </table>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

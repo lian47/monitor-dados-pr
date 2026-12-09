@@ -1,15 +1,16 @@
-import os
+from pathlib import Path
 import sqlite3
 from datetime import datetime
 import requests
 
-CAMINHO_BANCO = os.path.join(os.path.dirname(__file__), "..", "data", "midia_parana.db")
+CAMINHO_BANCO = Path(__file__).resolve().parent.parent / "data" / "midia_parana.db"
 
 CIDADES = [
     {"nome": "Curitiba", "lat": -25.4284, "lon": -49.2733},
     {"nome": "Londrina", "lat": -23.3045, "lon": -51.1696},
     {"nome": "Maringa", "lat": -23.4205, "lon": -51.9333},
 ]
+
 
 def traduzir_clima(codigo_wmo):
     mapa_codigos = {
@@ -25,6 +26,7 @@ def traduzir_clima(codigo_wmo):
         95: "Trovoada",
     }
     return mapa_codigos.get(codigo_wmo, "Condição variada")
+
 
 def criar_banco():
     conexao = sqlite3.connect(CAMINHO_BANCO)
@@ -44,12 +46,13 @@ def criar_banco():
     conexao.commit()
     conexao.close()
 
+
 def executar_etl():
     print("Iniciando rotina de ETL...")
     criar_banco()
     agora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
-    conexao = sqlite3.connect("../data/midia_parana.db")
+    conexao = sqlite3.connect(CAMINHO_BANCO)
     cursor = conexao.cursor()
 
     for cidade in CIDADES:
@@ -84,6 +87,7 @@ def executar_etl():
     conexao.commit()
     conexao.close()
     print("ETL finalizado com sucesso! Dados salvos em 'midia_parana.db'.")
+
 
 if __name__ == "__main__":
     executar_etl()
