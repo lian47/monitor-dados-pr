@@ -1,9 +1,11 @@
+import csv
 from pathlib import Path
 import sqlite3
 from datetime import datetime
 import requests
 
 CAMINHO_BANCO = Path(__file__).resolve().parent.parent / "data" / "midia_parana.db"
+CAMINHO_CSV = Path(__file__).resolve().parent.parent / "data" / "dados_clima.csv"
 
 CIDADES = [
     {"nome": "Curitiba", "lat": -25.4284, "lon": -49.2733},
@@ -46,11 +48,23 @@ def criar_banco():
     conexao.commit()
     conexao.close()
 
+def exportar_para_csv():
+    conexao = sqlite3.connect(CAMINHO_BANCO)
+    cursor = conexao.cursor()
+    cursor.execute("SELECT id, cidade, temperatura, velocidade_vento, condicao, data_coleta FROM registros_clima")
+    linhas = cursor.fetchall()
+    conexao.close()
+
+    with open(CAMINHO_CSV, mode="w", newline="", encoding="utf-8") as arquivo:
+        escritor = csv.writer(arquivo, delimiter=";")
+        escritor.writerow(["id", "cidade", "temperatura", "velocidade_vento", "condicao", "data_coleta"])
+        escritor.writerows(linhas)
 
 def executar_etl():
     print("Iniciando rotina de ETL...")
     criar_banco()
     agora = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+
 
     conexao = sqlite3.connect(CAMINHO_BANCO)
     cursor = conexao.cursor()
@@ -86,6 +100,7 @@ def executar_etl():
 
     conexao.commit()
     conexao.close()
+    exportar_para_csv()
     print("ETL finalizado com sucesso! Dados salvos em 'midia_parana.db'.")
 
 

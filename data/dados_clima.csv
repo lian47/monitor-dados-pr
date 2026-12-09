@@ -1,0 +1,46 @@
+id;cidade;temperatura;velocidade_vento;condicao;data_coleta
+1;Curitiba;26.4;17.5;Condição variada;2026-12-07 14:56:06
+2;Londrina;27.4;11.0;Condição variada;2026-12-07 14:56:06
+3;Maringa;27.1;11.0;Condição variada;2026-12-07 14:56:06
+4;Curitiba;25.5;5.9;Céu limpo;2026-12-07 17:49:04
+5;Londrina;24.4;10.0;Condição variada;2026-12-07 17:49:04
+6;Maringa;23.4;7.6;Condição variada;2026-12-07 17:49:04
+7;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:07
+8;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:07
+9;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:07
+10;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:09
+11;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:09
+12;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:09
+13;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:12
+14;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:12
+15;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:12
+16;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:16
+17;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:16
+18;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:16
+19;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:19
+20;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:19
+21;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:19
+22;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:18:21
+23;Londrina;22.2;15.7;Condição variada;2026-12-09 10:18:21
+24;Maringa;24.4;19.0;Condição variada;2026-12-09 10:18:21
+25;Curitiba;19.1;13.4;Condição variada;2026-12-09 10:19:23
+26;Londrina;22.2;15.7;Condição variada;2026-12-09 10:19:23
+27;Maringa;24.4;19.0;Condição variada;2026-12-09 10:19:23
+28;Curitiba;19.1;11.9;Condição variada;2026-12-09 10:31:20
+29;Londrina;22.4;15.3;Condição variada;2026-12-09 10:31:20
+30;Maringa;24.5;19.4;Condição variada;2026-12-09 10:31:20
+31;Curitiba;19.1;11.9;Condição variada;2026-12-09 10:42:53
+32;Londrina;22.4;15.3;Condição variada;2026-12-09 10:42:53
+33;Maringa;24.5;19.4;Condição variada;2026-12-09 10:42:53
+34;Curitiba;19.1;11.9;Condição variada;2026-12-09 10:43:41
+35;Londrina;22.4;15.3;Condição variada;2026-12-09 10:43:41
+36;Maringa;24.5;19.4;Condição variada;2026-12-09 10:43:41
+37;Curitiba;19.1;10.2;Condição variada;2026-12-09 10:44:59
+38;Londrina;22.7;15.0;Condição variada;2026-12-09 10:44:59
+39;Maringa;24.6;19.7;Condição variada;2026-12-09 10:44:59
+40;Curitiba;21.8;14.1;Condição variada;2026-12-09 11:26:08
+41;Londrina;22.1;14.7;Pancadas de chuva;2026-12-09 11:26:08
+42;Maringa;22.8;23.8;Condição variada;2026-12-09 11:26:08
+43;Curitiba;21.8;14.1;Condição variada;2026-12-09 11:26:15
+44;Londrina;22.1;14.7;Pancadas de chuva;2026-12-09 11:26:15
+45;Maringa;22.8;23.8;Condição variada;2026-12-09 11:26:15
